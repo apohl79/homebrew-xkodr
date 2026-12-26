@@ -1,6 +1,6 @@
 cask "xkodr" do
-  version "2.12.0"
-  sha256 "c2e10f5af46ab7cdff28ad66ded6bb4a62eeaff760e3dcf5c3baf667059f7ef7"
+  version "2.13.0"
+  sha256 "28f457e0666dc8d6f70a5b333efcf7ed746dbbc4fac269e70f3b207c745d8082"
 
   url "https://github.com/apohl79/xkodr/releases/download/v#{version}/xkodr-macos-#{version}.zip"
   name "Xkodr"
